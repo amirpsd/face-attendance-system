@@ -1,0 +1,29 @@
+# Local biometric data and attendance records
+/data/
+/review/
+/attendance.xlsx
+/~$attendance.xlsx
+
+# Model weights and partial downloads (downloaded by the application)
+/models/*.onnx
+/models/*.onnx.part
+
+# Local debugging, sample images, and benchmark output
+/_dbg.py
+/_test_imgs/
+/benchmark/results/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
